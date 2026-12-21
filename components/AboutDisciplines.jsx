@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Reveal from "./motion/Reveal";
 import Stagger, { StaggerItem } from "./motion/Stagger";
+import StrategicPartnerships from "./StrategicPartnerships";
 
 const PILLARS = [
   {
@@ -74,6 +75,8 @@ export default function AboutDisciplines() {
           </Stagger>
         </div>
       </div>
+
+      <StrategicPartnerships />
 
       <div className="mt-24">
         <Reveal as="p" className="font-poppins text-sm font-bold uppercase tracking-[0.15em] text-brand-orange">
